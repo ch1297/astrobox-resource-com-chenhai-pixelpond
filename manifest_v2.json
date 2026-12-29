@@ -1,0 +1,60 @@
+{
+  "item": {
+    "id": "com.chenhai.pixelpond",
+    "restype": "quick_app",
+    "name": "像素鱼塘",
+    "description": "本作需购买密钥并激活后方可游玩。请从资源页的购买入口取得密钥，无需加入群聊。购买前请查看设备名额、换机规则与渔获及繁育概率。\n\n从晴风溪的木桥抛出第一竿。看到叹号，点一下收竿；碰到猛冲的鱼王，先松线，等张力回落再拉。想慢慢玩？打开轻松模式，咬钩后不用抢时间。\n\n八处钓场藏着 80 种鱼。翻开寻鱼手札，循着鱼影选饵，追踪还没见过的鱼，集齐各处的钓场印章。把喜欢的鱼带回四个鱼缸，投喂、布置水景，看看孵出的小鱼随了谁的花纹。天气与事件均为游戏模拟。\n\n首次激活需本作专用密钥和手环设备码，激活后可离线游玩。相同设备码可用原密钥找回，不重复扣除名额；设备码变化需新名额。进度保存在手环，找回授权不能恢复存档。安卓伴侣与联网排行可选，手机同步不是云备份。",
+    "preview": [
+      "media/42519.png",
+      "media/42520.png",
+      "media/42521.png"
+    ],
+    "icon": "media/42518.png",
+    "cover": "media/42517.png",
+    "author": [
+      {
+        "name": "ch666",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "2.2.5",
+      "file_name": "downloads/pond-2.2.5-212x520.rpk",
+      "versionCode": 9
+    },
+    "xmb10nfc": {
+      "version": "2.2.5",
+      "file_name": "downloads/pond-2.2.5-212x520.rpk",
+      "versionCode": 9
+    },
+    "xmb10p": {
+      "version": "2.2.5",
+      "file_name": "downloads/pond-2.2.5-336x480.rpk",
+      "versionCode": 9
+    },
+    "xmb11": {
+      "version": "2.2.5",
+      "file_name": "downloads/pond-2.2.5-212x520.rpk",
+      "versionCode": 9
+    },
+    "xmb11nfc": {
+      "version": "2.2.5",
+      "file_name": "downloads/pond-2.2.5-212x520.rpk",
+      "versionCode": 9
+    },
+    "xmb9": {
+      "version": "2.2.5",
+      "file_name": "downloads/pond-2.2.5-212x540.rpk",
+      "versionCode": 9
+    },
+    "xmb9p": {
+      "version": "2.2.5",
+      "file_name": "downloads/pond-2.2.5-336x480.rpk",
+      "versionCode": 9
+    }
+  },
+  "ext": {}
+}
