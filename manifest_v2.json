@@ -18,42 +18,53 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "爱发电",
+      "url": "https://afdian.com/item/a99908de034311f28602525400c8052f",
+      "icon": "arrow-line-right"
+    },
+    {
+      "title": "激活网站",
+      "url": "https://band.ocecho.top/",
+      "icon": "arrow-line-right"
+    }
+  ],
   "downloads": {
     "xmb10": {
-      "version": "2.2.5",
-      "file_name": "downloads/pond-2.2.5-212x520.rpk",
-      "versionCode": 9
+      "version": "2.3.0",
+      "file_name": "downloads/pond-2.3.0-212x520.rpk",
+      "versionCode": 10
     },
     "xmb10nfc": {
-      "version": "2.2.5",
-      "file_name": "downloads/pond-2.2.5-212x520.rpk",
-      "versionCode": 9
+      "version": "2.3.0",
+      "file_name": "downloads/pond-2.3.0-212x520.rpk",
+      "versionCode": 10
     },
     "xmb10p": {
-      "version": "2.2.5",
-      "file_name": "downloads/pond-2.2.5-336x480.rpk",
-      "versionCode": 9
+      "version": "2.3.0",
+      "file_name": "downloads/pond-2.3.0-336x480.rpk",
+      "versionCode": 10
     },
     "xmb11": {
-      "version": "2.2.5",
-      "file_name": "downloads/pond-2.2.5-212x520.rpk",
-      "versionCode": 9
+      "version": "2.3.0",
+      "file_name": "downloads/pond-2.3.0-212x520.rpk",
+      "versionCode": 10
     },
     "xmb11nfc": {
-      "version": "2.2.5",
-      "file_name": "downloads/pond-2.2.5-212x520.rpk",
-      "versionCode": 9
+      "version": "2.3.0",
+      "file_name": "downloads/pond-2.3.0-212x520.rpk",
+      "versionCode": 10
     },
     "xmb9": {
-      "version": "2.2.5",
-      "file_name": "downloads/pond-2.2.5-212x540.rpk",
-      "versionCode": 9
+      "version": "2.3.0",
+      "file_name": "downloads/pond-2.3.0-212x540.rpk",
+      "versionCode": 10
     },
     "xmb9p": {
-      "version": "2.2.5",
-      "file_name": "downloads/pond-2.2.5-336x480.rpk",
-      "versionCode": 9
+      "version": "2.3.0",
+      "file_name": "downloads/pond-2.3.0-336x480.rpk",
+      "versionCode": 10
     }
   },
   "ext": {}
